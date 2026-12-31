@@ -1,0 +1,32 @@
+:root,[data-theme="light"],body.admin-body{--primary:#5b34b0;--primary-hover:#44248a;--primary-soft:#f0ecfa;--primary-grad:#5b34b0;--bg:#fbfaff;--text:#1d1733;--text-2:#544d6e;--muted:#6f6888;--border:#e4e0f0;--radius:12px;--radius-lg:12px;--radius-sm:8px}
+body.admin-body{font-family:'Source Sans 3',system-ui,sans-serif}
+.admin-body :is(h1,h2,h3){font-family:'Bricolage Grotesque',system-ui,sans-serif;font-weight:600;letter-spacing:0}
+.admin-body .hero{background:#1d1733!important;box-shadow:none}.admin-body .hero::before,.admin-body .hero::after{display:none}
+.admin-body .btn-primary{background:#5b34b0!important;box-shadow:none}.admin-body .btn-primary:hover{background:#44248a!important;transform:none}
+.admin-body :focus-visible{outline:3px solid #5b34b0;outline-offset:2px}
+/* menu latéral lisible */
+body.admin-body .sidebar{background:#1d1733!important}
+body.admin-body .sidebar :is(a,a span,a svg,p,small,h2,h3,.logo-text,.logo-tagline,[class*="label"],[class*="title"],[class*="section"],[class*="brand"] *){color:#dcd7ee!important;-webkit-text-fill-color:#dcd7ee;opacity:1!important}
+body.admin-body .sidebar a.active,body.admin-body .sidebar a.active :is(span,svg){color:#44248a!important;-webkit-text-fill-color:#44248a}
+
+/* ===== navigation en haut avec pastille liquide ===== */
+body.admin-body .admin-layout{display:block!important}
+body.admin-body .sidebar{position:sticky!important;inset:0 0 auto 0!important;width:100%!important;height:auto!important;max-height:none!important;display:flex!important;flex-direction:row!important;align-items:center;gap:12px;padding:10px 16px!important;overflow:visible!important;transform:none!important;z-index:40}
+body.admin-body .sidebar-header{padding:0!important;margin:0;border:0;flex:none}
+body.admin-body .sidebar .user-mini,body.admin-body .nav-divider,body.admin-body #menu-toggle,body.admin-body .menu-toggle,body.admin-body .sidebar-toggle{display:none!important}
+body.admin-body .sidebar-nav{position:relative;display:flex!important;flex-direction:row!important;flex-wrap:nowrap;gap:4px;flex:1 1 0;min-width:0;margin:0;padding:5px!important;overflow-x:auto;overflow-y:hidden;scrollbar-width:thin;scrollbar-color:#6b5f94 transparent;background:rgb(255 255 255/.07);border-radius:999px}
+body.admin-body .sidebar-nav .nav-item{position:relative;z-index:1;flex:none;width:auto!important;min-height:44px;margin:0!important;padding:0 16px!important;display:flex;align-items:center;gap:8px;white-space:nowrap;border-radius:999px;background:transparent!important;box-shadow:none!important;transform:none!important}
+body.admin-body .sidebar-nav .nav-item::before,body.admin-body .sidebar-nav .nav-item::after{display:none!important}
+body.admin-body .sidebar-nav .nav-item:hover:not(.active){background:rgb(255 255 255/.1)!important}
+.nav-pill{position:absolute;top:5px;left:0;height:44px;width:0;border-radius:999px;pointer-events:none;background:linear-gradient(#fff,#e9e2fb);box-shadow:inset 0 1px 0 #fff,inset 0 -3px 8px rgb(91 52 176/.25),0 4px 14px rgb(0 0 0/.3);transition:transform .5s cubic-bezier(.3,1.35,.5,1),width .5s cubic-bezier(.3,1.35,.5,1)}
+body.admin-body .sidebar-footer{margin:0!important;padding:0!important;border:0!important;flex:none;white-space:nowrap}
+body.admin-body .main-content{margin-left:0!important;width:100%}
+body.admin-body .topbar{position:static!important}
+@media(max-width:700px){body.admin-body .sidebar{flex-wrap:wrap}body.admin-body .sidebar-nav{order:3;flex-basis:100%}body.admin-body .sidebar-footer{margin-left:auto!important}}
+@media(prefers-reduced-motion:reduce){.nav-pill{transition:none}}
+@media print{body.admin-body .sidebar{display:none!important}}
+body.admin-body .nav-pill,body.admin-body .sidebar-nav .nav-item{border-radius:999px!important}
+body.admin-body .sidebar-footer{display:flex!important;flex-direction:row!important;gap:4px}
+body.admin-body .sidebar-nav .nav-item .badge-count{color:#fff!important;-webkit-text-fill-color:#fff}
+/* 8 indicateurs : 4 + 4 au lieu de 6 + 2 */
+@media(min-width:1000px){#dash-kpis{grid-template-columns:repeat(4,minmax(0,1fr))!important}}
